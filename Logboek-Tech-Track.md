@@ -30,9 +30,11 @@ Vandaag heb ik veel aan de styling van mijn pagina gedaan. Ook heb ik wat dingen
 ## Di 29-10
 Vandaag ben ik in de ochtend bezig geweest met errors oplossen, zo had ik een probleem met ‘this’. Dit hadden meer mensen in mijn groepje en heb ik uiteindelijk opgelost door de code van Manouk in mijn functie te plaatsen:
 
-`const self = this;`
-`var results = self.results;`
+```bash
+const self = this;
+var results = self.results;
+```
 
-Verder heb ik in mijn code bronvermelding toegevoegd, van wie ik bijvoorbeeld sommige stukjes code had. Daarnaast heb ik geprobeerd routing toe te voegen, maar dit vind ik nog erg lastig. Ook heb ik knoppen toegevoegd met type instrument, waarbij ik morgen wil proberen dat je hierop kunt klikken en dat je dan deze instrumenten te zien krijgt (filteren). 
+Daarnaast heb ik mijn hele readme en wiki opnieuw geschreven en verbeterd. Verder heb ik in mijn code bronvermelding toegevoegd, van wie ik bijvoorbeeld sommige stukjes code had. Daarnaast heb ik geprobeerd routing toe te voegen, maar dit vind ik nog erg lastig. Ook heb ik knoppen toegevoegd met type instrument, waarbij ik morgen wil proberen dat je hierop kunt klikken en dat je dan deze instrumenten te zien krijgt (filteren). 
 
 
