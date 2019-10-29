@@ -20,6 +20,19 @@ Verder ben ik aan de slag gegaan met SPARQL en met mijn webapp. Het is gelukt om
 Na de uitleg van vanochtend kreeg ik weer opnieuw het gevoel dat ik het niet snapte, maar met hulp van klasgenoten is het uiteindelijk wel gelukt om de data op mijn webapp te krijgen. Eerst had ik alleen de titels, maar uiteindelijk is het ook gelukt om de afbeeldingen te laten zien. 
 
 # Week 2
+## Vakantie
+In de herfstvakantie heb ik geprobeerd mijn SPARQL query zo te schrijven, dat ik van alle cultuurgebieden de muziekinstrumenten kon zien. Dit was alleen helaas niet gelukt. Verder ben ik een beetje verder gegaan met de styling van mijn pagina. 
+
+# Week 3
 ## Ma 28-10
 Vandaag heb ik veel aan de styling van mijn pagina gedaan. Ook heb ik wat dingen in de basis aangepast, eerst was mijn opbouw met componenten heel omslachtig: in het ene component haalde ik de SPARQL op, die ik in een ander component aansprak en op mijn pagina liet zien. Nu heb ik dit allemaal in één component staan, waardoor het voor mezelf ook overzichtelijker is. Verder heb ik mijn SPARQL query verder geschreven, zodat ik straks dingen heb om op te kunnen filteren. Verder heb ik nu bij elk instrument naast de titel en een plaatje ook het jaartal en de plaats waar het vandaan komt neer gezet. 
+
+## Di 29-10
+Vandaag ben ik in de ochtend bezig geweest met errors oplossen, zo had ik een probleem met ‘this’. Dit hadden meer mensen in mijn groepje en heb ik uiteindelijk opgelost door de code van Manouk in mijn functie te plaatsen:
+
+`const self = this;`
+`var results = self.results;`
+
+Verder heb ik in mijn code bronvermelding toegevoegd, van wie ik bijvoorbeeld sommige stukjes code had. Daarnaast heb ik geprobeerd routing toe te voegen, maar dit vind ik nog erg lastig. Ook heb ik knoppen toegevoegd met type instrument, waarbij ik morgen wil proberen dat je hierop kunt klikken en dat je dan deze instrumenten te zien krijgt (filteren). 
+
 
