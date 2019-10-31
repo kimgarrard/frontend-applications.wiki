@@ -37,4 +37,39 @@ var results = self.results;
 
 Daarnaast heb ik mijn hele readme en wiki opnieuw geschreven en verbeterd. Verder heb ik in mijn code bronvermelding toegevoegd, van wie ik bijvoorbeeld sommige stukjes code had. Daarnaast heb ik geprobeerd routing toe te voegen, maar dit vind ik nog erg lastig. Ook heb ik knoppen toegevoegd met type instrument, waarbij ik morgen wil proberen dat je hierop kunt klikken en dat je dan deze instrumenten te zien krijgt (filteren). 
 
+## Wo 30-10
+Vandaag ben ik begonnen met mijn SPARQL code herschrijven en dankzij Ivo ben ik op het idee gekomen om meerdere queries te schrijven per gebied. Nu heb ik voor Afrika, Azië, Oceanië en Amerika een losse query geschreven. 
+
+Mijn SPARQL code (deze is voor Afrika) ziet er nu als volgt uit
+```bash
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX dc: <http://purl.org/dc/elements/1.1/>
+    PREFIX dct: <http://purl.org/dc/terms/>
+    PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+    PREFIX edm: <http://www.europeana.eu/schemas/edm/>
+    PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+
+    SELECT ?cho ?title ?typeLabel ?img ?year ?placeName
+    WHERE {
+      <https://hdl.handle.net/20.500.11840/termmaster1248> skos:narrower* ?type .
+      <https://hdl.handle.net/20.500.11840/termmaster3> skos:narrower* ?place .
+
+      ?type skos:prefLabel ?typeLabel .
+      ?cho edm:object ?type .
+      ?cho dc:title ?title .
+      ?cho edm:isShownBy ?img .
+      OPTIONAL {?cho dct:created ?year } .
+      ?cho dct:spatial ?place .
+      ?place skos:prefLabel ?placeName .
+
+      FILTER langMatches(lang(?title), "ned")
+    }
+```
+
+Daarna ben ik begonnen met routing, dit is uiteindelijk gelukt met een [tutorial](https://www.youtube.com/watch?v=mY2MiaYiSdw). Verder ben ik begonnen met filteren op mijn site: ik wilde dat als je op een knop klikt dat je dan de goede query ophaalt en deze content op mijn site kwam te staan. Dit lukte mij eerst met mijn eigen code, ik had een apart component 'Afrika' gemaakt, waarbij die de query van Afrika ophaalde en liet zien wanneer je op de knop klikte. Dit deed ik aan de hand van routing. Het enige probleem hierbij was dat ik dan 
+
+
+Hier struggelde ik eerst heel erg mee, omdat ik echt geen idee had hoe ik dat voor elkaar kon krijgen. 
+
 
