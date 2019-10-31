@@ -86,7 +86,7 @@ Vandaag ben ik begonnen met mijn SPARQL code herschrijven en dankzij Ivo ben ik 
 
 Mijn SPARQL code (deze is voor Afrika) ziet er nu als volgt uit
 ```bash
-PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+    PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
     PREFIX dc: <http://purl.org/dc/elements/1.1/>
     PREFIX dct: <http://purl.org/dc/terms/>
@@ -111,9 +111,20 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     }
 ```
 
-Daarna ben ik begonnen met routing, dit is uiteindelijk gelukt met een [tutorial](https://www.youtube.com/watch?v=mY2MiaYiSdw). Verder ben ik begonnen met filteren op mijn site: ik wilde dat als je op een knop klikt dat je dan de goede query ophaalt en deze content op mijn site kwam te staan. Dit lukte mij eerst met mijn eigen code, ik had een apart component 'Afrika' gemaakt, waarbij die de query van Afrika ophaalde en liet zien wanneer je op de knop klikte. Dit deed ik aan de hand van routing. Het enige probleem hierbij was dat ik dan 
+Daarna ben ik begonnen met routing, dit is uiteindelijk gelukt met een [tutorial](https://www.youtube.com/watch?v=mY2MiaYiSdw). Verder ben ik begonnen met filteren op mijn site: ik wilde dat als je op een knop klikt dat je dan de goede query ophaalt en deze content op mijn site kwam te staan. Dit lukte mij eerst met mijn eigen code, ik had een apart component 'Afrika' gemaakt, waarbij die de query van Afrika ophaalde en liet zien wanneer je op de knop klikte. Dit deed ik aan de hand van routing. Het enige probleem hierbij was dat ik dan voor alle continenten (Afrika, Azië, etc.) weer een apart component moest maken, waardoor het dus niet dynamisch wordt ingeladen. 
 
+Toen ik aan Robert vroeg hoe ik dat dan moest doen, zei hij dat het handig zou zijn om een apart bestand met de queries aan te maken die je dan vervolgens bij de buttons in laat. Dit heb ik geprobeerd en hier struggelde ik eerst heel erg mee, omdat ik echt geen idee had hoe ik dat voor elkaar kon krijgen. Uiteindelijk heeft Kris mij hiermee geholpen en is het uiteindelijk gelukt. 
 
-Hier struggelde ik eerst heel erg mee, omdat ik echt geen idee had hoe ik dat voor elkaar kon krijgen. 
+```bash
+<section class="buttons">
+   <button v-on:click="getAfrikaResults">Afrika</button>
+   <button v-on:click="getAzieResults">Azië</button>
+   <button v-on:click="getOceanieResults">Oceanië</button>
+   <button v-on:click="getAmerikaResults">Amerika</button>
+</section>
+   <Instrumenten
+     v-bind:instrumenten="results"
+   />
+```
 
 
