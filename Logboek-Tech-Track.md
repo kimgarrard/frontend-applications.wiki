@@ -132,4 +132,14 @@ Onderstaande code is de code voor mijn knoppen, wanneer je op een knop klikt wor
 Verder heb ik een homepagina aangemaakt en een pagina waarin je de instrumenten kunt zien, dit heb ik gedaan om te oefenen met routen. 
 
 ## Do 31-10
-Vandaag heb ik ervoor gezorgd dat er bij default al instrumenten op de pagina staan. Eerst moest je eerst op een knop drukken voordat er content wordt ingeladen, nu staan er standaard de muziekinstrumenten uit Afrika. Dit heb ik in de created() gezet. 
+Vandaag heb ik ervoor gezorgd dat er bij default al instrumenten op de pagina staan. Eerst moest je eerst op een knop drukken voordat er content wordt ingeladen, nu staan er standaard de muziekinstrumenten uit Afrika. Dit heb ik in de created() gezet 
+
+```bash
+created() {
+    this.runQuery(this.url, queries.afrikaQuery);
+  },
+```
+
+Wanneer je op een andere knop klikt worden de results overschreven en zie je andere muziekinstrumenten. Ook heb ik wat extra css toegepast.
+
+Verder heb ik vandaag issues aangemaakt met wat ik nog moest doen, heb ik mijn readme en wiki bijgewerkt en heb ik  uiteindelijk mijn website gedeployd. 
