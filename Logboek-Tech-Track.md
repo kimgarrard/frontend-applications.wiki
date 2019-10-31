@@ -26,7 +26,11 @@ npm run serve
 
 ## Do 17-10
 Vandaag hebben we een dag waarin we kunnen werken. Ik ben begonnen met youtube filmpjes over vue kijken, dit heeft mij heel veel inzicht gekregen in wat Vue nou precies is. Daarnaast heb ik extra uitleg gekregen van groepsgenoten en snap ik eindelijk een beetje hoe alles ongeveer werkt.
-Verder ben ik aan de slag gegaan met SPARQL en met mijn webapp. Het is gelukt om de data op te halen en als json string in mijn console te krijgen. Wat nog niet gelukt is is om de data op mijn site weer te geven, dit wil ik vrijdag gaan doen.
+Verder ben ik aan de slag gegaan met SPARQL en met mijn webapp. Het is gelukt om de data op te halen en als json string in mijn console te krijgen. Dit heb ik gedaan met de code van Laurens
+
+
+
+Wat nog niet gelukt is is om de data op mijn site weer te geven, dit wil ik vrijdag gaan doen.
 
 ## Vrij 18-10
 Na de uitleg van vanochtend kreeg ik weer opnieuw het gevoel dat ik het niet snapte, maar met hulp van klasgenoten is het uiteindelijk wel gelukt om de data op mijn webapp te krijgen. Eerst had ik alleen de titels, maar uiteindelijk is het ook gelukt om de afbeeldingen te laten zien. 
