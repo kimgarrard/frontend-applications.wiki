@@ -115,6 +115,8 @@ Daarna ben ik begonnen met routing, dit is uiteindelijk gelukt met een [tutorial
 
 Toen ik aan Robert vroeg hoe ik dat dan moest doen, zei hij dat het handig zou zijn om een apart bestand met de queries aan te maken die je dan vervolgens bij de buttons in laat. Dit heb ik geprobeerd en hier struggelde ik eerst heel erg mee, omdat ik echt geen idee had hoe ik dat voor elkaar kon krijgen. Uiteindelijk heeft Kris mij hiermee geholpen en is het uiteindelijk gelukt. 
 
+Onderstaande code is de code voor mijn knoppen, wanneer je op een knop klikt wordt die functie uitgevoerd. In de functie wordt de bijpassende querie opgehaald en omgezet in json. In het component 'Instrumenten' worden de resultaten doorgegeven en in html elementen ingeladen. 
+
 ```bash
 <section class="buttons">
    <button v-on:click="getAfrikaResults">Afrika</button>
@@ -122,9 +124,12 @@ Toen ik aan Robert vroeg hoe ik dat dan moest doen, zei hij dat het handig zou z
    <button v-on:click="getOceanieResults">Oceanië</button>
    <button v-on:click="getAmerikaResults">Amerika</button>
 </section>
-   <Instrumenten
-     v-bind:instrumenten="results"
-   />
+<Instrumenten
+ v-bind:instrumenten="results"
+/>
 ```
 
+Verder heb ik een homepagina aangemaakt en een pagina waarin je de instrumenten kunt zien, dit heb ik gedaan om te oefenen met routen. 
 
+## Do 31-10
+Vandaag heb ik ervoor gezorgd dat er bij default al instrumenten op de pagina staan. Eerst moest je eerst op een knop drukken voordat er content wordt ingeladen, nu staan er standaard de muziekinstrumenten uit Afrika. Dit heb ik in de created() gezet. 
