@@ -141,5 +141,6 @@ created() {
 ```
 
 Wanneer je op een andere knop klikt worden de results overschreven en zie je andere muziekinstrumenten. Ook heb ik wat extra css toegepast.
+Wat ik ook nog graag wilde doen, was de muziekinstrumenten op tijd selecteren. Dit was alleen met mijn data helaas niet mogelijk, omdat ik dan mijn SPARQL code om had moeten schrijven zodat er alleen vaste jaartallen zouden komen te staan. Het probleem is alleen dat als ik dat zou doen, ik bijna geen instrumenten meer zou over houden. 
 
 Verder heb ik vandaag issues aangemaakt met wat ik nog moest doen, heb ik mijn readme en wiki bijgewerkt en heb ik  uiteindelijk mijn website gedeployd. 
